@@ -27,7 +27,7 @@ BOARD_BOOT_HEADER_VERSION := 2
 # Kernel Specs & Stock Board Identification
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2 buildvariant=user
 BOARD_CUSTOM_BOOTIMG_MK :=
-BOARD_MKBOOTIMG_ARGS := --board "CY-X689-H696-G" --ramdisk_offset 0x07c80000 --tags_offset 0x0bc80000
+BOARD_MKBOOTIMG_ARGS := --board "CY-X689-H696-G" --kernel_offset 0x00080000 --ramdisk_offset 0x07c80000 --tags_offset 0x0bc80000 --dtb_offset 0x0bc80000 --header_version 2
 
 TARGET_PREBUILT_KERNEL := device/infinix/X689/prebuilt/kernel
 TARGET_PREBUILT_DTB := device/infinix/X689/prebuilt/dtb

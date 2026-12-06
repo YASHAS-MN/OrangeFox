@@ -60,7 +60,7 @@ jobs:
           
           # Patch Makefile rsync to prevent symlink over directory error (code 23)
           cd /home/runner/fox_12.1
-          sed -i 's/rsync -a/rsync -aK --delete/g' build/make/core/Makefile || true
+          sed -i 's/rsync -a/rsync -aK/g' build/make/core/Makefile || true
 
       - name: Compile OrangeFox (bootimage)
         run: |
